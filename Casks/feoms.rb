@@ -1,6 +1,6 @@
 cask "feoms" do
-  version "0.2.0"
-  sha256 "d65992e03a27a85f62a79ae201577594ba0af0c6b3aabce972330adcfe2fcfb4"
+  version "0.3.0"
+  sha256 "ceef335c6a1fe7480a52d6b4f2e17af918776d323b5200d4468d99fd19c2d578"
 
   url "https://github.com/ErikGajiumarovi/FEOMS/releases/download/v#{version}/FEOMS-macos-arm64.zip"
   name "FEOMS"
